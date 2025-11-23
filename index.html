@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Para Minha Namorada</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Arial", sans-serif;
+        background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+        color: #333;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        border-radius: 20px;
+        padding: 25px;
+        max-width: 480px;
+        width: 100%;
+        animation: fadeIn 1.5s ease;
+      }
+
+      h1 {
+        text-align: center;
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+        color: #c23b68;
+        animation: glow 2s ease-in-out infinite alternate;
+      }
+
+      p,
+      li {
+        line-height: 1.6;
+        font-size: 1rem;
+      }
+
+      ul {
+        padding-left: 20px;
+      }
+
+      li {
+        margin-bottom: 10px;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes glow {
+        from {
+          text-shadow: 0 0 5px #ff7aa2;
+        }
+        to {
+          text-shadow: 0 0 15px #ff2e6a;
+        }
+      }
+
+      .heart {
+        width: 30px;
+        height: 30px;
+        background: red;
+        position: relative;
+        margin: 20px auto 0;
+        transform: rotate(-45deg);
+        animation: pulse 1s infinite;
+      }
+
+      .heart::before,
+      .heart::after {
+        content: "";
+        width: 30px;
+        height: 30px;
+        background: red;
+        border-radius: 50%;
+        position: absolute;
+      }
+
+      .heart::before {
+        top: -15px;
+        left: 0;
+      }
+      .heart::after {
+        top: 0;
+        left: 15px;
+      }
+
+      @keyframes pulse {
+        0% {
+          transform: rotate(-45deg) scale(1);
+        }
+        50% {
+          transform: rotate(-45deg) scale(1.2);
+        }
+        100% {
+          transform: rotate(-45deg) scale(1);
+        }
+      }
+
+      @media (max-width: 450px) {
+        h1 {
+          font-size: 1.5rem;
+        }
+        p,
+        li {
+          font-size: 0.95rem;
+        }
+        .card {
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Oi Lívia ferreira, digo amor rsrs ops</h1>
+      <p>
+        Como você tá? Espero que bem, tirando essa dor na panturrilha ai né,
+        parece uma velha mas ok. Eu só vim aqui falar coisas idiotas mas pra ter
+        mais um pra coleção. Eu João Pedro Gomes da Silva estou com saudades
+        tlg, mo paia isso queria te dizer isso blz.
+      </p>
+
+      <p>
+        Eu comprovei que vou ser um baita pai zika então ô, aproveite, sim isso
+        teve um teor sekisual envolvido como sempre KKKKKKKK se você rir ai eu
+        vou saber ok.
+      </p>
+
+      <p>
+        Eu quero fazer diversas coisas com você então vou citar algumas aqui p
+        não te deixar mais curiosa do que você já é né:
+      </p>
+
+      <ul>
+        <li>
+          1 - Andar de mãozinha dada p rua MANO ANDAR DE MAO DADA CTG É MO
+          GOSTOSO DEMORO
+        </li>
+        <li>
+          2 - Dizer que te amo a todos os segundos que eu te ver sorrir
+          (necessário demais pro meu psicológico)
+        </li>
+        <li>
+          3 - Te abraçar por muito tempo p sentir seu cheirinho e o inchado que
+          você tem ai rsrsrs kKKKKKKKKKKKKKKKKKKKKKKKK
+        </li>
+        <li>
+          4 - Te chamar de fofão e rir e provavelmente ter que lidar com você
+          brava KKKKKKKKKKKKKK
+        </li>
+        <li>
+          5 - Te entupir de doce até pq se vc ta comendo eu também estou rsrs
+        </li>
+        <li>
+          6 - Te irritar por coisas mesmo sabendo que eu to errado KKKKKKKKKKK
+          amo esse
+        </li>
+        <li>
+          7 - Ficar te olhando as vezes e agradecer mentalmente a moça que fez
+          feitiço p isso dar certo (foi da boa essa)
+        </li>
+        <li>
+          8 - Assistir ctg um filme ou serie idiota horrível péssimo mas é você
+          que ta pedindo então eu faço tudo né
+        </li>
+        <li>
+          9 - Te fazer dormir deitada em mim ou ao contrario pq é bem mais
+          provável
+        </li>
+        <li>
+          10 - Namorar com você, casar com você, ter paz e uma família incrível
+          com você que sempre vai me dar orgulho e tranquilidade por ser com
+          você, a mulher que eu admiro. Eu te amo minha princesa
+        </li>
+      </ul>
+
+      <p>
+        só vou fazer ate o 10 pq é o numero da minha camiseta jogando bola então
+        é isso tlg. Ass: João Pedro Gomes da Silva apelido
+        (changesKKKKKKKKKKKKKKKKKK) parei prometo
+      </p>
+
+      <p>eu te amo cheirosa &lt;3</p>
+
+      <div class="heart"></div>
+    </div>
+
+    <script>
+      // efeito de revelação suave enquanto rola
+      const items = document.querySelectorAll("li, p");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = 1;
+              entry.target.style.transform = "translateY(0)";
+            }
+          });
+        },
+        { threshold: 0.2 }
+      );
+
+      items.forEach((item) => {
+        item.style.opacity = 0;
+        item.style.transform = "translateY(20px)";
+        item.style.transition = "opacity 0.8s ease, transform 0.8s ease";
+        observer.observe(item);
+      });
+    </script>
+  </body>
+</html>
